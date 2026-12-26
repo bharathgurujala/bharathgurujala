@@ -13,12 +13,12 @@ I build AI-powered applications using Python, FastAPI, and Retrieval-Augmented G
 
 ### 🚀 Featured Projects
 
-- **[ClaimSense](https://github.com/Bharathchowdar/claimsense)** — An AI-powered system that extracts and analyzes medical bills and insurance claim documents, checks coverage, and highlights billing discrepancies.
-- **[Enterprise IT Service Assistant](https://github.com/Bharathchowdar/Enterprise_IT_Service_Assistant)** — An AI assistant for enterprise IT service support.
-- **[Voice-Based Email System](https://github.com/Bharathchowdar/voice-based-email-system)** — A voice-driven system for working with email hands-free.
-- **[Banking Financial Risk Analytics](https://github.com/Bharathchowdar/Banking-Financial-Risk-Analytics)** — Analytics for assessing risk in banking and financial data.
+- **[ClaimSense](https://github.com/bharathgurujala/claimsense)** — An AI-powered system that extracts and analyzes medical bills and insurance claim documents, checks coverage, and highlights billing discrepancies.
+- **[Enterprise IT Service Assistant](https://github.com/bharathgurujala/Enterprise_IT_Service_Assistant)** — An AI assistant for enterprise IT service support.
+- **[Voice-Based Email System](https://github.com/bharathgurujala/voice-based-email-system)** — A voice-driven system for working with email hands-free.
+- **[Banking Financial Risk Analytics](https://github.com/bharathgurujala/Banking-Financial-Risk-Analytics)** — Analytics for assessing risk in banking and financial data.
 
 ### 📫 Connect with me
 
 - **LinkedIn:** [linkedin.com/in/bharath-gurujala-ai](https://www.linkedin.com/in/bharath-gurujala-ai/)
-- **GitHub:** [github.com/Bharathchowdar](https://github.com/Bharathchowdar)
+- **GitHub:** [github.com/bharathgurujala](https://github.com/bharathgurujala)
