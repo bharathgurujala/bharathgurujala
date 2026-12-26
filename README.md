@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Gurujala Bharath 👋
 
-<!--
-**Bharathchowdar/Bharathchowdar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## GenAI Engineer | Hyderabad, India
 
-Here are some ideas to get you started:
+I build AI-powered applications using Python, FastAPI, and Retrieval-Augmented Generation (RAG) — turning large language models into practical, production-ready products.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack
+
+- **Languages:** Python
+- **Backend:** FastAPI
+- **AI / GenAI:** RAG, LLMs, AI agents, prompt engineering
+- **Focus areas:** AI-powered automation, document intelligence, voice interfaces, and financial risk analytics
+
+### 🚀 Featured Projects
+
+- **[ClaimSense](https://github.com/Bharathchowdar/claimsense)** — An AI-powered system that extracts and analyzes medical bills and insurance claim documents, checks coverage, and highlights billing discrepancies.
+- **[Enterprise IT Service Assistant](https://github.com/Bharathchowdar/Enterprise_IT_Service_Assistant)** — An AI assistant for enterprise IT service support.
+- **[Voice-Based Email System](https://github.com/Bharathchowdar/voice-based-email-system)** — A voice-driven system for working with email hands-free.
+- **[Banking Financial Risk Analytics](https://github.com/Bharathchowdar/Banking-Financial-Risk-Analytics)** — Analytics for assessing risk in banking and financial data.
+
+### 📫 Connect with me
+
+- **LinkedIn:** [linkedin.com/in/bharath-gurujala-ai](https://www.linkedin.com/in/bharath-gurujala-ai/)
+- **GitHub:** [github.com/Bharathchowdar](https://github.com/Bharathchowdar)
